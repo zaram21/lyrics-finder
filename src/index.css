@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-gray-100;
+}
+
+html {
+  font-family: 'Inter', sans-serif;
+}
+
+html[lang="fa"] {
+  font-family: 'Vazirmatn', sans-serif;
+}
